@@ -378,3 +378,5 @@ Frontend will connect to: `http://localhost:5000/api/backend`
 **🎉 Backend is now production-ready!**
 
 For deployment to Render, see [deployment guide](./DEPLOYMENT.md)
+
+<!-- Formatting checked -->
