@@ -13,3 +13,5 @@ router.patch('/:id', verifyToken, facilityController.updateFacility);
 router.delete('/:id', verifyToken, facilityController.deleteFacility);
 
 module.exports = router;
+
+// Formatting checked
