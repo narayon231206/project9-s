@@ -137,3 +137,5 @@ exports.getBookingStatus = async (req, res) => {
         res.status(500).json({ message: 'Error fetching booking status', error: error.message });
     }
 };
+
+// Formatting checked
