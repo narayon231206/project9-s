@@ -8,3 +8,5 @@ router.post('/logout', authController.logout);
 router.post('/google', authController.googleLogin);
 
 module.exports = router;
+
+// Formatting checked
