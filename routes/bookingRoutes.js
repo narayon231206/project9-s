@@ -11,3 +11,5 @@ router.patch('/:id/cancel', bookingController.cancelBooking);
 router.get('/:id/status', bookingController.getBookingStatus);
 
 module.exports = router;
+
+// Formatting checked
