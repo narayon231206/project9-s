@@ -52,3 +52,5 @@ const verifyOwner = (req, res, next) => {
 };
 
 module.exports = { verifyToken, verifyOwner };
+
+// Formatting checked
