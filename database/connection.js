@@ -69,3 +69,5 @@ const connectDB = async () => {
 };
 
 module.exports = connectDB;
+
+// Formatting checked
