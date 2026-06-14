@@ -13,3 +13,5 @@ router.patch('/:id', verifyToken, tutorController.updateTutor);
 router.delete('/:id', verifyToken, tutorController.deleteTutor);
 
 module.exports = router;
+
+// Formatting checked
