@@ -119,3 +119,5 @@ exports.getTutorById = async (req, res) => {
         res.status(500).json({ message: 'Error fetching tutor', error: error.message });
     }
 };
+
+// Formatting checked
