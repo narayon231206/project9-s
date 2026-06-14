@@ -76,3 +76,5 @@ exports.googleLogin = async (req, res) => {
         res.status(500).json({ message: 'Error with Google login', error: error.message });
     }
 };
+
+// Formatting checked
