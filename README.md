@@ -57,3 +57,5 @@ Available areas:
 
 ## Live Links
 - Backend API: https://mediqueue-server.onrender.com/
+
+<!-- Last Checked: June 2026 -->
